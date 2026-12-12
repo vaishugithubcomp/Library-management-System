@@ -10,7 +10,7 @@
 
 ![Java](https://github.com/vaishugithubcomp/Library-management-System/blob/717803ca12788596f513e733dd8d62bc7a0fb111/Screenshot%202026-12-12%20231513.png))
 ![MS Access](https://github.com/vaishugithubcomp/Library-management-System/blob/9b8232c5a75d5317cd54065280bf3e7becfb64aa/README.md)
-![JDBC]()
+![JDBC](https://github.com/vaishugithubcomp/Library-management-System/blob/e9627ad3dbda02a05404352420cb69f9cb217a3e/Screenshot%202026-12-12%20231637.png)
 ![Year]()
 
 </div>
