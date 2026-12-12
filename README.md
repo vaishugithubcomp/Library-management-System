@@ -8,8 +8,8 @@
 
 *Catalogue it. Issue it. Return it. Fine it. Report it.*
 
-![Java]("C:\Users\Admin\OneDrive\Pictures\Screenshots\Screenshot 2026-12-12 231513.png")
-![MS Access]("C:\Users\Admin\OneDrive\Pictures\Screenshots\Screenshot 2026-12-12 231541.png")
+![Java](https://github.com/vaishugithubcomp/Library-management-System/blob/717803ca12788596f513e733dd8d62bc7a0fb111/Screenshot%202026-12-12%20231513.png))
+![MS Access]()
 ![JDBC]("C:\Users\Admin\OneDrive\Pictures\Screenshots\Screenshot 2026-12-12 231637.png")
 ![Year]("C:\Users\Admin\OneDrive\Pictures\Screenshots\Screenshot 2026-12-12 231702.png")
 
