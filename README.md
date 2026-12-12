@@ -9,9 +9,9 @@
 *Catalogue it. Issue it. Return it. Fine it. Report it.*
 
 ![Java](https://github.com/vaishugithubcomp/Library-management-System/blob/717803ca12788596f513e733dd8d62bc7a0fb111/Screenshot%202026-12-12%20231513.png))
-![MS Access]()
-![JDBC]("C:\Users\Admin\OneDrive\Pictures\Screenshots\Screenshot 2026-12-12 231637.png")
-![Year]("C:\Users\Admin\OneDrive\Pictures\Screenshots\Screenshot 2026-12-12 231702.png")
+![MS Access](https://github.com/vaishugithubcomp/Library-management-System/blob/9b8232c5a75d5317cd54065280bf3e7becfb64aa/README.md)
+![JDBC]()
+![Year]()
 
 </div>
 
