@@ -12,7 +12,7 @@
 **login Page**
 ![MS Access](https://github.com/vaishugithubcomp/Library-management-System/blob/f7c19a4524a349fb34e20e79331ee38d3385f475/Screenshot%202026-12-12%20231541.png)
 
-**Dashboard of the Library Management System**
+**Dashboard **
 ![JDBC](https://github.com/vaishugithubcomp/Library-management-System/blob/e9627ad3dbda02a05404352420cb69f9cb217a3e/Screenshot%202026-12-12%20231637.png)
 
 **Forms**
